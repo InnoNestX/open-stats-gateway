@@ -7,7 +7,7 @@
     "start": "node server.js"
   },
   "dependencies": {
-    "@upstash/redis": "^1.28.0",
+    "@upstash/redis": "latest",
     "@vercel/speed-insights": "^2.0.0",
     "hono": "^4.0.0"
   },
