@@ -9,7 +9,7 @@
   "dependencies": {
     "@upstash/redis": "latest",
     "@vercel/speed-insights": "^2.0.0",
-    "hono": "^4.0.0"
+    "hono": "^4.13.26"
   },
   "devDependencies": {
     "wrangler": "^4.168.0"
