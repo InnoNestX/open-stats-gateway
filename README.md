@@ -10,7 +10,7 @@
 [![License](https://img.shields.io/badge/license-MIT-blue?style=flat-square)](LICENSE)
 [![Total API Calls](https://img.shields.io/endpoint?url=https://open.xuxuclassmate.com/api/badge/total-calls)](https://github.com/InnoNestX/open-stats-gateway)
 
-🐛 [Report Bug](https://github.com/InnoNestX/open-stats-gateway/issues) · 🔧 [Submit PR](https://github.com/InnoNestX/open-stats-gateway/pulls) · ⭐ [Star Repo](https://github.com/InnoNestX/open-stats-gateway) · 💖 [Sponsor](https://github.com/sponsors/InnoNestX) · 💬 [Discussions](https://github.com/InnoNestX/open-stats-gateway/discussions)
+🐛 [Report Bug](https://github.com/InnoNestX/open-stats-gateway/issues) · 🔧 [Submit PR](https://github.com/InnoNestX/open-stats-gateway/pulls) · ⭐ [Star Repo](https://github.com/InnoNestX/open-stats-gateway) · 💬 [Discussions](https://github.com/InnoNestX/open-stats-gateway/discussions)
 
 ## ✨ Features
 
@@ -319,8 +319,6 @@ MIT
 
 If this project helps you, consider supporting us:
 
-- 🌟 [GitHub Sponsors](https://github.com/sponsors/InnoNestX) - Become a sponsor
-- ☕ [Buy Me a Coffee](https://buymeacoffee.com/xuxuclassmate) - One-time support
 - ⭐ [Star this repo](https://github.com/InnoNestX/open-stats-gateway) - It's free and means a lot!
 
 ## 👤 Author
